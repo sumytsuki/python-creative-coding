@@ -12,6 +12,7 @@ This repository explores the intersection of mathematics, programming, and digit
 | :--- | :--- |
 | [Golden Koi](./golden-koi) | A luminous koi fish swimming through a digital world. |
 | [Eternal Rose](./eternal-rose) | A procedural 3D rose blooming through ASCII characters, surrounded by golden particles. |
+| [Golden Koi II — The Mandala](./golden-koi-mandala) | A generative ASCII animation featuring golden and ivory koi, radial symmetry, and a luminous lotus. |
 
 ## Technologies
 
