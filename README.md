@@ -16,6 +16,7 @@ This repository explores the intersection of mathematics, programming, and digit
 | [Starry Night](./starry-night) | A Van Gogh-inspired ASCII animation featuring swirling skies, glowing stars, and a procedural landscape. |
 | [Golden Koi II — The Mandala](./golden-koi-mandala) | A generative ASCII animation featuring golden and ivory koi, radial symmetry, and a luminous lotus. |
 | [Signal](./signal) | An ASCII animation exploring distance and contact through halftone rendering, glowing particles, and two approaching hands. |
+| [Sakura Tunnel](./sakura-tunnel) | An immersive procedural ASCII journey through a moonlit cherry blossom avenue, featuring glowing lanterns, torii gates, and drifting petals. |
 
 ## Technologies
 
